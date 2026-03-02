@@ -1,0 +1,182 @@
+input{
+    width: 330px;
+    height: 25px;
+     margin-left: 25px;
+    margin-top: 70px;
+    border-radius: 10px;
+    box-shadow: 2px 3px 10px black;
+}
+input::placeholder{
+    padding-left: 50px;
+}
+.search{
+    font-size: 20px;
+background-color: red;
+ box-shadow: 2px 3px 10px black;
+color: white;
+animation : changecolor 6s forwards alternate;
+animation-delay: 6s;
+}
+@keyframes changecolor{
+  0%{
+    background-color: red;
+  }
+  100%{
+    background-color: navy;
+  }
+}
+.searchbar{
+    position: relative;
+    z-index: 10;
+}
+.display{
+    width: 1540px;
+    height: 350px;
+  margin-top: -145px;
+  animation : fadein 3s forwards ease-in ;
+  animation-delay: 6s;
+  opacity: 0;
+  border: 2px solid black;
+  box-shadow: 2px 3px 10px black;
+  overflow: hidden;
+}
+@keyframes fadein {
+    0%{
+        opacity: 0;
+    }
+    65% {
+opacity: 0.8;
+    }
+    100%{
+        opacity: 1;
+    }
+}
+.flights{
+    margin-top: 10px;
+    width: 1515px;
+    height: 960px;
+    /* border: 3px dotted crimson; */
+}
+.card{
+    border: 2px solid black;
+    width: 300px;
+    height: 330px;
+    margin-top: 10px;
+    margin-left: 55px;
+    float: left;
+    background-color: white;
+    box-shadow: 2px 3px 10px black;
+    border-radius: 10px;
+     /* animation:flyin 4s forwards ease-in ;
+     animation-delay: 6s;
+}
+@keyframes flyin {
+    0%{
+        margin-top: 30px;
+        opacity: 0;
+    }
+    70%{
+        opacity: 0.3;
+    }
+    100%{
+        margin-top: 10px;
+        opacity: 1;
+    }
+} */
+}
+
+.domestic{
+    width: 290px;
+    height: 200px;
+    margin: 5px;
+    margin-bottom: 2px;
+}
+
+h2{
+    text-align: center;
+    font-size: 70px;
+   font-family: Lavishly Yours;
+   word-spacing: 20px;
+   color: aliceblue;
+}
+h3{
+    text-align: center;
+    font-size: 30px;
+}
+p{
+    margin-bottom: 0;
+}
+@font-face {
+    font-family: Lavishly Yours;
+    src: url(Lavishly_Yours/LavishlyYours-Regular.ttf) format(truetype);
+}
+.book{
+    margin-left: 100px;
+    margin-top: 3px;
+    background-color: rgba(0, 128, 0, 0.596);
+    color: white;
+}
+.domesticflights{
+    /* border: 2px solid black; */
+    margin-top: 10px;
+    height: 480px;
+ background-color: rgba(197, 252, 186, 0.559);
+}
+.internationalflights{
+     /* border: 2px solid black; */
+    height: 480px;
+ background-color: rgba(213, 214, 255, 0.559);
+ margin-top: 10px;
+ animation : fadein 3.5s forwards ease-in ;
+ animation-delay: 6s;
+ opacity: 0;
+}
+#green{
+    text-shadow: 
+   0 0 3px green,         /* soft golden glow */
+    0 0 10px green,        /* brighter glow */
+    -1px -1px 0 black,    /* top-left stroke */
+    1px -1px 0 black,     /* top-right stroke */
+    -1px 1px 0 black,     /* bottom-left stroke */
+    1px 1px 0 black;      /* bottom-right stroke */
+}
+#blue{
+    text-shadow: 
+   0 0 3px blue,         /* soft golden glow */
+    0 0 10px blue,        /* brighter glow */
+    -1px -1px 0 black,    /* top-left stroke */
+    1px -1px 0 black,     /* top-right stroke */
+    -1px 1px 0 black,     /* bottom-left stroke */
+    1px 1px 0 black;      /* bottom-right stroke */
+}
+#cardup{
+    margin-top: -45px;
+}
+#blu{
+    background-color: rgba(0, 0, 255, 0.486);
+}
+ .slider {
+  display: flex;
+  width: 300%;              /* 2 images = 200% */
+  height: 100%;
+  animation: slide 12s linear infinite;
+}
+ .slider img {
+  width: 1540px;
+  height: 350px;
+  object-fit: cover;
+}
+
+/* Keyframes for sliding */
+@keyframes slide {
+  0%   { transform: translateX(0%); }
+  30%  { transform: translateX(0%); }
+
+  33%  { transform: translateX(-33.33%); }
+  63%  { transform: translateX(-33.33%); }
+
+  66%  { transform: translateX(-66.66%); }
+  96%  { transform: translateX(-66.66%); }
+
+  100% { transform: translateX(0%); } /* loop back smoothly */
+}

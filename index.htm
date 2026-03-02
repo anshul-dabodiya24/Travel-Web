@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travelweb</title>
+</head>
+<body>
+    <link rel="stylesheet" href="styletour.css">
+    <link rel="stylesheet" href="stylecontent.css">
+    <header>🛩TRAVEL WΞB</header>
+    <div class="logo"><img src="logo.png" alt=""></div>
+    <!-- Hamburger Menu Button -->
+<div class="menu-btn" onclick="toggleMenu()">
+  ☰
+</div>
+
+<!-- Sidebar Navigation -->
+<div class="sidebar" id="sidebar">
+  <a href="index.htm">台 Home</a>
+  <a href="#">Plans</a>
+  <a href="#">Tickets</a>
+  <a href="#">My-Trips</a>
+</div>
+
+<main>
+    <div class="plane"> <img src="aeroplane.webp" alt=""></div>
+    <div class="slogan">𝓑𝓸𝓸𝓴  𝔂𝓸𝓾𝓻  𝓣𝓸𝓾𝓻  𝓗𝓮𝓻𝓮!</div>
+<div class="searchbar">
+  <input type="text" placeholder="Search with Destination..">
+   <button type="submit" class="search">Go</button>
+</div>
+
+<div class="display">
+  <div class="slider">
+    <img src="banner 1.png" alt="" height="350px" width="1540px">
+    <img src="banner2.png" alt="" height="350px" width="1540px">
+    <img src="banner3.png" alt="" height="350px" width="1540px">
+
+  </div>
+</div>
+
+<div class="flights">
+  
+  
+  <div class="internationalflights">
+    <h2 id="blue" style="font-size: 60px;">Inter-National Flights</h2>
+    <div class="card" id="cardup">
+      <img src="dubai.webp" alt="" class="domestic"> <hr>
+      <h3>Dubai</h3>
+      <p style="font-size: 13px;">“Fly to Dubai – where deserts meet skyscrapers.”</p>
+      <p style="font-size: 16px;">Book your gateway to luxury, adventure, and endless horizons.</p>
+      <button class="book" id="blu">Book Now</button>
+    </div>
+    <div class="card">
+      <img src="los angeles.jpg" alt="" class="domestic"> <hr>
+      <h3>Los Angeles</h3>
+      <p style="font-size: 13px;">“Fly to Los Angeles – the city of stars and dreams.”</p>
+      <p style="font-size: 16px;">Book your escape From Hollywood to the Pacific Coast, LA is calling you!</p>
+      <button class="book" id="blu">Book Now</button>
+    </div>
+    <div class="card">
+      <img src="new york.jpg" alt="" class="domestic"> <hr>
+      <h3>New York</h3>
+      <p style="font-size: 13px;">Fly to New York – the city that never sleeps awaits.”</p>
+      <p style="font-size: 16px;">Book From Times Square to Central Park, experience the heartbeat of America.</p>
+      <button class="book" id="blu">Book Now</button>
+    </div>
+    <div class="card" id="cardup">
+      <img src="paris.webp" alt="" class="domestic"> <hr>
+      <h3>Paris</h3>
+      <p style="font-size: 13px;">“Fly to Paris – where love meets timeless beauties.</p>
+      <p style="font-size: 16px;">Book your escape From the Eiffel Tower to charming streets, an eternal idea.</p>
+      <button class="book" id="blu">Book Now</button>
+    </div>
+  </div>
+  <div class="domesticflights">
+  <h2 id="green">Domestic Flights</h2>
+  <div class="card" id="cardup">
+  <img src="himachal.avif" alt="" class="domestic"> <hr>
+  <h3>Kashmir</h3>
+  <p style="font-size: 13px;">“Fly to Kashmir – paradise on earth awaits you! ”</p>
+  <p style="font-size: 16px;">From snow-capped peaks to serene valleys, discover the magic of Kashmir.</p>
+  <button class="book">Book Now</button>
+  </div>
+  <div class="card">
+  <img src="goa.jpg" alt="" class="domestic"> <hr>
+  <h3>Goa</h3>
+  <p style="font-size: 14px;">“Fly to Goa – where the waves meet your soul.”</p>
+  <p style="font-size: 16px;">Book your escape to golden beaches & endless sunsets.</p>
+  <button class="book">Book Now</button>
+  </div>
+  <div class="card">
+  <img src="manali.jpg" alt="" class="domestic"> <hr>
+  <h3>Manali</h3>
+  <p style="font-size: 13px;">“Fly to Manali – where snow peaks and valleys call.”</p>
+  <p style="font-size: 16px;">Book your vacation for Adventure, romance, and serenity – Manali has it all.”</p>
+  <button class="book">Book Now</button>
+  </div>
+  <div class="card" id="cardup">
+  <img src="mumbai.jpg" alt="" class="domestic"> <hr>
+  <h3>Mumbai</h3>
+  <p style="font-size: 13px;">“Fly to Mumbai – the city of dreams and energy.”</p>
+  <p style="font-size: 16px;">Book From Marine Drive to Bollywood lights, Mumbai never sleeps.</p>
+  <button class="book">Book Now</button>
+  </div>
+  </div>
+</div>
+
+</main>
+    
+        <script>
+          function toggleMenu() {
+            document.getElementById("sidebar").classList.toggle("open");
+          }
+        </script>
+</body>
+</html>

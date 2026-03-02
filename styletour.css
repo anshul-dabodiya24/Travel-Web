@@ -1,0 +1,155 @@
+*{
+    margin: 0%;
+}
+header{
+background-color: red;
+color: antiquewhite;
+text-shadow: 2px 3px 12px black ;
+text-align: center;
+font-size:80px ;
+animation : changecolor 6s forwards normal;
+animation-delay: 6s;
+}
+@keyframes changecolor{
+  0%{
+    background-color: red;
+  }
+  100%{
+    background-color: navy;
+  }
+}
+.logo{
+    width: 180px;
+    margin-left: 0%;
+    margin-top: -90px;
+}
+.logo img{
+    width: 100%;
+}
+body{
+    overflow-x: hidden;
+    /* background: linear-gradient(rgba(210, 209, 209, 0.5), rgba(210, 209, 209, 0.5)),  url(back.jpg); */
+    background-image: url(back.jpg);
+}
+.plane{
+    width: 500px;
+    float: right ;
+    margin-top: -150px;
+    position: absolute;
+    animation: slideplane 5s  linear forwards ;
+}
+.plane img{
+    width: 100% ;
+}
+@keyframes slideplane {
+    0%{
+        left: -200px;
+        opacity: 1;
+    }
+    90%{
+        opacity: 1;
+    }
+    100%{
+        left: 100% ;
+        opacity:0;
+    }
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Hamburger Button */
+.menu-btn {
+  font-size: 30px;
+  cursor: pointer;
+  padding: 10px 20px;
+  position: fixed;
+  top: 25px;
+  right: 30px;
+  z-index: 1001;
+  background-color: #f50505 ;
+  color: white;
+  border-radius: 3px solid white;
+  animation : changecolor 6s forwards alternate;
+animation-delay: 6s;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: -250px; /* Hidden initially */
+  height: 100%;
+  width: 250px;
+  background-color: #dd0404;
+  padding-top: 60px;
+  transition: 0.3s;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  animation : changecolor 6s forwards alternate;
+animation-delay: 6s;
+}
+
+.sidebar a {
+    font-size: 20px;
+    text-align: center;
+    margin-top: 80px;
+  padding: 15px 25px;
+  text-decoration: none;
+  color: white;
+  transition: 0.2s;
+}
+
+.sidebar a:hover {
+  background-color: #dd0404;
+  animation : changecolor 6s forwards alternate;
+animation-delay: 6s;
+}
+
+/* Show Sidebar */
+.sidebar.open {
+  right: 0;
+}
+.slogan{
+  position: relative;
+    margin: 10px;
+    color: rgb(254, 251, 251);
+    font-size: 40px;
+ text-shadow:
+    0 0 3px gold,         /* soft golden glow */
+    0 0 10px gold,        /* brighter glow */
+    -1px -1px 0 black,    /* top-left stroke */
+    1px -1px 0 black,     /* top-right stroke */
+    -1px 1px 0 black,     /* bottom-left stroke */
+    1px 1px 0 black;      /* bottom-right stroke */
+    animation:textside 4s linear forwards;
+    left: -700px;
+}
+@keyframes textside{
+  0%{
+    left: -700px ;
+  }
+  90%{
+    opacity: 1;
+  }
+  100%{
+left: 520px;
+opacity: 1;
+  }
+}
+.slogan {
+  animation: textside 4s linear forwards, fadeout 2s ease forwards;
+  animation-delay: 0s, 6s; /* first runs immediately, fadeout starts after 6s */
+}
+
+/* Fadeout keyframe */
+@keyframes fadeout {
+  from { opacity: 1; }
+  to { opacity: 0;  margin-top: -10px;}
+}
+
+
+
